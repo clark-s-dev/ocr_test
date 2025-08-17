@@ -1,0 +1,7 @@
+RECEIPT
+Store: Example Store
+Date: 01/15/2024
+Items:
+- Product A: $10.00
+- Product B: $20.00
+Total: $30.00

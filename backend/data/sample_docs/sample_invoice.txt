@@ -1,0 +1,5 @@
+INVOICE
+Invoice #: 12345
+Date: 2024-01-15
+Bill To: Acme Corp
+Amount: $1,234.56
